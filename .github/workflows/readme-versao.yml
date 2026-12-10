@@ -22,7 +22,11 @@ jobs:
   readme:
     runs-on: ubuntu-latest
     steps:
+      # No evento de release o checkout padrão é a tag (HEAD solto); o README
+      # vive na branch padrão.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
 
       - name: Reescrever o bloco da última versão
         env:
@@ -77,4 +81,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
           git commit -am "README: última versão $tag"
-          git push
+          git push origin "HEAD:${{ github.event.repository.default_branch }}"
