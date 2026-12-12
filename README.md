@@ -3,9 +3,9 @@
 Instalador do add-in Catena para o Revit. O código-fonte não fica neste repositório.
 
 <!-- ultima-versao:inicio (gerado pelo workflow readme-versao.yml; não editar à mão) -->
-**Última versão / Latest version: [Catena plugin Revit 1.0 beta.94](https://github.com/dvalls/CatenaPluginRevit/releases/tag/v1.0.0-beta.94)** (2026-12-11)
+**Última versão / Latest version: [Catena plugin Revit 1.0 beta.95](https://github.com/dvalls/CatenaPluginRevit/releases/tag/v1.0.0-beta.95)** (2026-12-12)
 
-[⬇️ Baixar / Download CatenaPluginRevit-1.0.0-beta.94.msi](https://github.com/dvalls/CatenaPluginRevit/releases/download/v1.0.0-beta.94/CatenaPluginRevit-1.0.0-beta.94.msi)
+[⬇️ Baixar / Download CatenaPluginRevit-1.0.0-beta.95.msi](https://github.com/dvalls/CatenaPluginRevit/releases/download/v1.0.0-beta.95/CatenaPluginRevit-1.0.0-beta.95.msi)
 <!-- ultima-versao:fim -->
 
 ## Instalar
