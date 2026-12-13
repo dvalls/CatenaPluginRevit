@@ -1,0 +1,88 @@
+<!doctype html>
+<!-- Desenho da aba Catena para a home (não é print do Revit): os ícones são os
+     mesmos de imagens/icones, a ordem e os nomes são os de studioBIMApp.cs.
+     Fotografado por gerar-imagens.mjs; ?tema=escuro dá a versão escura. -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<style>
+  :root { --fundo: #f3f4f6; --painel: #fbfbfc; --borda: #d4d7db; --texto: #2b2f33; --titulo: #6b7178; --aba: #ffffff; --barra: #e7e9ec; }
+  .escuro { --fundo: #2b3038; --painel: #353b44; --borda: #4a515b; --texto: #e6e9ed; --titulo: #a9b0b9; --aba: #353b44; --barra: #23272e; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font: 12px "Segoe UI", "Inter", system-ui, sans-serif; color: var(--texto); background: transparent; padding: 16px; display: inline-block; }
+  .janela { background: var(--fundo); border: 1px solid var(--borda); border-radius: 10px; overflow: hidden; box-shadow: 0 6px 24px rgba(0,0,0,.12); display: inline-block; }
+  .abas { display: flex; gap: 2px; padding: 6px 10px 0; background: var(--barra); }
+  .abas span { padding: 6px 14px; color: var(--titulo); border-radius: 6px 6px 0 0; }
+  .abas .ativa { background: var(--aba); color: var(--texto); font-weight: 600; box-shadow: inset 0 2px 0 #3b9ceb; }
+  .faixa { display: flex; gap: 6px; padding: 8px; background: var(--aba); }
+  .painel { display: flex; flex-direction: column; background: var(--painel); border: 1px solid var(--borda); border-radius: 6px; }
+  .botoes { display: flex; align-items: flex-start; gap: 2px; padding: 6px 6px 4px; flex: 1; }
+  .titulo { text-align: center; color: var(--titulo); font-size: 11px; padding: 3px 0 4px; border-top: 1px solid var(--borda); }
+  .grande { width: 66px; display: flex; flex-direction: column; align-items: center; gap: 5px; padding: 4px 2px; text-align: center; line-height: 1.2; }
+  .grande img { width: 32px; height: 32px; }
+  .grande.split::after { content: "▾"; font-size: 9px; color: var(--titulo); margin-top: -3px; }
+  .pilha { display: flex; flex-direction: column; gap: 5px; padding: 4px 6px; }
+  .pilha div { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+  .pilha img { width: 16px; height: 16px; }
+  .marca { position: relative; margin-right: 8px; }
+  .marca b { position: absolute; top: -4px; right: -9px; background: #e05a47; color: #fff; font-size: 9px; border-radius: 8px; padding: 0 4px; line-height: 14px; }
+</style>
+</head>
+<body>
+<div class="janela">
+  <div class="abas"><span class="ativa">Catena</span><span>Arquitetura</span><span>Estrutura</span><span>Sistemas</span><span>Inserir</span><span>Anotar</span><span>Vista</span><span>Gerenciar</span></div>
+  <div class="faixa">
+    <div class="painel">
+      <div class="botoes">
+        <div class="grande split"><img src="../../imagens/icones/catena.png" />Conta</div>
+        <div class="grande"><img src="../../imagens/icones/catena.png" />Projeto</div>
+        <div class="pilha">
+          <div><img src="../../imagens/icones/links.svg" />Links</div>
+          <div><span class="marca"><img src="../../imagens/icones/apontamentos.svg" /><b>3</b></span>Apontamentos</div>
+          <div><img src="../../imagens/icones/clashes.svg" />Clashes</div>
+        </div>
+        <div class="grande"><img src="../../imagens/icones/publicar_folhas.svg" />Publicar folhas</div>
+        <div class="grande"><img src="../../imagens/icones/enviar_modelo.svg" />Enviar modelo</div>
+        <div class="grande"><img src="../../imagens/icones/rotulo.svg" />Rótulo</div>
+        <div class="grande"><img src="../../imagens/icones/anotar.svg" />Anotar</div>
+      </div>
+      <div class="titulo">Catena</div>
+    </div>
+    <div class="painel">
+      <div class="botoes">
+        <div class="grande"><img src="../../imagens/icones/cotagem.svg" />Cotagem automática</div>
+        <div class="grande"><img src="../../imagens/icones/renumerar.svg" />Renumerar</div>
+        <div class="grande split"><img src="../../imagens/icones/niveis.png" />Níveis forma</div>
+        <div class="grande split"><img src="../../imagens/icones/cargas.png" />Cargas forma</div>
+        <div class="grande split"><img src="../../imagens/icones/corte_esquematico.svg" />Cortes</div>
+        <div class="grande split"><img src="../../imagens/icones/locacao_estaca.svg" />Locação</div>
+      </div>
+      <div class="titulo">Estrutura</div>
+    </div>
+    <div class="painel">
+      <div class="botoes">
+        <div class="grande"><img src="../../imagens/icones/criar_furos.svg" />Criar furos</div>
+        <div class="grande"><img src="../../imagens/icones/cotar_furos.svg" />Cotar furos</div>
+        <div class="pilha">
+          <div><img src="../../imagens/icones/agrupar_selecao.svg" />Agrupar seleção</div>
+          <div><img src="../../imagens/icones/agrupar_vista.svg" />Agrupar na vista</div>
+          <div><img src="../../imagens/icones/validar_furos.svg" />Validar furos</div>
+        </div>
+        <div class="grande"><img src="../../imagens/icones/cotar_caixas.svg" />Cotar caixas</div>
+      </div>
+      <div class="titulo">MEP</div>
+    </div>
+    <div class="painel">
+      <div class="botoes">
+        <div class="grande"><img src="../../imagens/icones/configuracoes.svg" />Config.</div>
+        <div class="grande"><img src="../../imagens/icones/sobre.svg" />Sobre</div>
+      </div>
+      <div class="titulo">Geral</div>
+    </div>
+  </div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("tema") === "escuro") document.documentElement.classList.add("escuro");
+</script>
+</body>
+</html>

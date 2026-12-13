@@ -1,14 +1,18 @@
-name: Atualizar versão no README
+name: Atualizar a home (README)
 
-# Mantém o bloco "Última versão" do README apontando para o release mais
-# recente. Os releases chegam aqui pelo workflow do repositório privado, com um
-# PAT; release criado por PAT dispara este evento (com o GITHUB_TOKEN não
-# dispararia). O agendamento diário cobre um evento perdido.
+# Monta o README.md a partir de .github/home/modelo.md e dos releases daqui:
+# versão atual, link do MSI e versões anteriores (.github/home/home.mjs). Os
+# releases chegam pelo workflow do repositório privado, com um PAT; release
+# criado por PAT dispara este evento (com o GITHUB_TOKEN não dispararia). O
+# agendamento diário cobre um evento perdido; o push cobre mudança no modelo.
 on:
   release:
     types: [published, edited, deleted]
   schedule:
     - cron: '0 9 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/home/modelo.md', '.github/home/home.mjs', '.github/workflows/readme-versao.yml']
   workflow_dispatch:
 
 permissions:
@@ -28,57 +32,22 @@ jobs:
         with:
           ref: ${{ github.event.repository.default_branch }}
 
-      - name: Reescrever o bloco da última versão
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Montar o README
         env:
-          GH_TOKEN: ${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node .github/home/home.mjs .github/home/modelo.md README.md
+
+      - name: Publicar se mudou
         run: |
-          set -euo pipefail
-
-          # Todos os releases são pré-lançamento, então /releases/latest não
-          # serve. Vale o publicado por último que tenha um .msi.
-          ultimo=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '
-            [ .[] | select(.draft | not)
-                  | {tag: .tag_name, nome: .name, data: .published_at,
-                     msi: ([.assets[] | select(.name | endswith(".msi"))][0])}
-                  | select(.msi != null) ]
-            | sort_by(.data) | last')
-
-          if [ "$ultimo" = "null" ] || [ -z "$ultimo" ]; then
-            echo "Nenhum release com .msi"; exit 0
-          fi
-
-          tag=$(jq -r .tag <<<"$ultimo")
-          nome=$(jq -r '.nome // .tag' <<<"$ultimo")
-          data=$(jq -r '.data[0:10]' <<<"$ultimo")
-          arquivo=$(jq -r .msi.name <<<"$ultimo")
-          url=$(jq -r .msi.browser_download_url <<<"$ultimo")
-          pagina="https://github.com/$GITHUB_REPOSITORY/releases/tag/$tag"
-
-          bloco=$(cat <<FIM
-          <!-- ultima-versao:inicio (gerado pelo workflow readme-versao.yml; não editar à mão) -->
-          **Última versão / Latest version: [$nome]($pagina)** ($data)
-
-          [⬇️ Baixar / Download $arquivo]($url)
-          <!-- ultima-versao:fim -->
-          FIM
-          )
-          bloco=$(sed 's/^          //' <<<"$bloco")
-
-          python3 - "$bloco" <<'PY'
-          import re, sys
-          bloco = sys.argv[1]
-          texto = open("README.md", encoding="utf-8").read()
-          padrao = re.compile(r"<!-- ultima-versao:inicio.*?<!-- ultima-versao:fim -->", re.S)
-          if not padrao.search(texto):
-              sys.exit("README sem os marcadores ultima-versao")
-          open("README.md", "w", encoding="utf-8").write(padrao.sub(lambda _: bloco, texto))
-          PY
-
           if git diff --quiet README.md; then
-            echo "README já está em $tag"; exit 0
+            echo "README já está atualizado"; exit 0
           fi
-
+          versao=$(grep -o 'download/[^/]*/' README.md | head -1 | cut -d/ -f2)
           git config user.name "github-actions[bot]"
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
-          git commit -am "README: última versão $tag"
+          git commit -am "README: última versão $versao"
           git push origin "HEAD:${{ github.event.repository.default_branch }}"
