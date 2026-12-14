@@ -11,7 +11,7 @@
 <h1 align="center">Catena plugin Revit</h1>
 
 <p align="center">
-  As ferramentas de estrutura e MEP da equipe e o Catena Build dentro do Revit.<br />
+  O Catena Build dentro do Revit.<br />
   Envie modelos, acompanhe apontamentos e clashes e publique folhas sem sair do projeto.
 </p>
 
@@ -39,12 +39,11 @@ Notas e arquivos desta versão: [página do release]({{RELEASE_URL}}).
    vêm marcadas.
 2. Abra o Revit. A aba **Catena** é a primeira da faixa de opções.
 3. Clique em **Entrar** e use o seu e-mail e senha do Catena. Depois, em
-   **Projeto**, conecte o arquivo ao projeto. A aba passa a mostrar as
-   ferramentas das suas disciplinas.
+   **Projeto**, conecte o arquivo ao projeto.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="imagens/aba-catena-escura.png" />
-  <img src="imagens/aba-catena.png" alt="A aba Catena no Revit, com os painéis Catena, Estrutura, MEP e Geral" />
+  <img src="imagens/aba-catena.png" alt="A aba Catena no Revit, com os painéis Catena e Geral" />
 </picture>
 
 ## Recursos
@@ -65,39 +64,13 @@ acendem quando o arquivo tem um projeto conectado.
 | <img src="imagens/icones/rotulo.svg" width="28" /> | **Rótulo** | Escreve um rótulo composto na planta e atualiza quando o parâmetro muda |
 | <img src="imagens/icones/anotar.svg" width="28" /> | **Anotar** | Tira um print da vista ativa e abre o editor de anotação do Catena |
 
-### Estrutura
-
-| | Botão | O que faz |
-| :-: | --- | --- |
-| <img src="imagens/icones/cotagem.svg" width="28" /> | **Cotagem automática** | Cota entre dois pontos |
-| <img src="imagens/icones/renumerar.svg" width="28" /> | **Renumerar** | Renumera pilares, vigas, lajes, fundações ou estacas na ordem de leitura da planta |
-| <img src="imagens/icones/niveis.png" width="28" /> | **Níveis forma** | Colore os níveis da planta de forma; **Ao vivo** mantém as cores enquanto você modela |
-| <img src="imagens/icones/cargas.png" width="28" /> | **Cargas forma** | Colore as cargas da planta de forma, também com **Ao vivo** |
-| <img src="imagens/icones/corte_esquematico.svg" width="28" /> | **Corte esquemático** | Gera o corte esquemático de níveis a partir da vista de corte |
-| <img src="imagens/icones/bonecos.png" width="28" /> | **Criar bonecos** | Na folha, cria os cortes com os bonecos das vigas e os posiciona sobre a planta |
-| <img src="imagens/icones/locacao_estaca.svg" width="28" /> | **Locação de estaca** | Colore as estacas por tipo e loca cada uma entre os eixos |
-| <img src="imagens/icones/locacao_fundacao.svg" width="28" /> | **Locação de fundação** | Etiqueta pilares e blocos e loca o centro de cada bloco |
-
-### MEP
-
-| | Botão | O que faz |
-| :-: | --- | --- |
-| <img src="imagens/icones/criar_furos.svg" width="28" /> | **Criar furos** | Cria os furos onde as instalações cruzam vigas e lajes |
-| <img src="imagens/icones/cotar_furos.svg" width="28" /> | **Cotar furos** | Cota o centro de cada furo até a borda mais perto e etiqueta a família |
-| <img src="imagens/icones/agrupar_selecao.svg" width="28" /> | **Agrupar** | Junta os furos selecionados ou os visíveis na vista |
-| <img src="imagens/icones/validar_furos.svg" width="28" /> | **Validar furos** | Lista os furos fora das tolerâncias da viga e da laje, para aprovar, revisar ou apagar |
-| <img src="imagens/icones/cotar_caixas.svg" width="28" /> | **Cotar caixas** | Cota as caixas e descidas de eletroduto na estrutura |
-
 ### Do seu jeito
 
-- **Ferramentas por disciplina.** Com o projeto conectado, cada pessoa vê só
-  os painéis das disciplinas em que está no Catena. Arquitetura e coordenação
-  veem tudo; em **Config.** dá para mostrar todas as ferramentas.
 - <img src="imagens/icones/configuracoes.svg" width="18" /> **Config.**
-  guarda estilos de texto, estilo de cota, escalas e cores de todos os
-  comandos, pelo nome (valem em qualquer arquivo).
-- Tema claro, escuro ou o mesmo do Revit. Português por padrão, inglês se
-  preferir.
+  guarda as preferências do plugin: tema claro, escuro ou o mesmo do Revit, e
+  idioma (português por padrão, inglês se preferir).
+- <img src="imagens/icones/sobre.svg" width="18" /> **Sobre** mostra a versão
+  instalada e avisa quando há uma nova.
 
 ## Instalação
 
@@ -121,8 +94,7 @@ acendem quando o arquivo tem um projeto conectado.
 <details>
 <summary>In English</summary>
 
-Catena plugin Revit brings the team's structure and MEP tools and Catena
-Build into Revit 2021 to 2027. Download the latest `.msi` above, close Revit
+Catena plugin Revit brings Catena Build into Revit 2021 to 2027. Download the latest `.msi` above, close Revit
 and run it; Windows may ask for administrator permission, and SmartScreen may
 ask for *More info*, then *Run anyway*, since the installer is not signed yet.
 The interface is Portuguese by default; English can be chosen in **Config.**
