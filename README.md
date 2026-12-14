@@ -10,22 +10,22 @@
 </p>
 
 <p align="center">
-  <b>Versão 1.0 beta.114</b> · 14 de dezembro de 2026 · Revit 2021 a 2027
+  <b>Versão 1.0 beta.115</b> · 14 de dezembro de 2026 · Revit 2021 a 2027
 </p>
 
 <p align="center">
-  <a href="https://github.com/dvalls/CatenaPluginRevit/releases/download/v1.0.0-beta.114/CatenaPluginRevit-1.0.0-beta.114.msi"><b>⬇️ Baixar CatenaPluginRevit-1.0.0-beta.114.msi</b></a> (29,9 MB)
+  <a href="https://github.com/dvalls/CatenaPluginRevit/releases/download/v1.0.0-beta.115/CatenaPluginRevit-1.0.0-beta.115.msi"><b>⬇️ Baixar CatenaPluginRevit-1.0.0-beta.115.msi</b></a> (29,9 MB)
 </p>
 
 ## Baixar
 
 | Sistema | Instalador | Tamanho | Revit |
 | --- | --- | --- | --- |
-| Windows 10 e 11 | [**CatenaPluginRevit-1.0.0-beta.114.msi**](https://github.com/dvalls/CatenaPluginRevit/releases/download/v1.0.0-beta.114/CatenaPluginRevit-1.0.0-beta.114.msi) | 29,9 MB | 2021, 2022, 2023, 2024, 2025, 2026 e 2027 |
+| Windows 10 e 11 | [**CatenaPluginRevit-1.0.0-beta.115.msi**](https://github.com/dvalls/CatenaPluginRevit/releases/download/v1.0.0-beta.115/CatenaPluginRevit-1.0.0-beta.115.msi) | 29,9 MB | 2021, 2022, 2023, 2024, 2025, 2026 e 2027 |
 
 Quem já tem o plugin instalado não precisa voltar aqui: quando sai uma versão
 nova, o botão **Sobre** da aba Catena avisa e atualiza com um clique.
-Notas e arquivos desta versão: [página do release](https://github.com/dvalls/CatenaPluginRevit/releases/tag/v1.0.0-beta.114).
+Notas e arquivos desta versão: [página do release](https://github.com/dvalls/CatenaPluginRevit/releases/tag/v1.0.0-beta.115).
 
 ## Como funciona
 
@@ -83,6 +83,7 @@ acendem quando o arquivo tem um projeto conectado.
 
 ## Versões anteriores
 
+- [**1.0 beta.114**](https://github.com/dvalls/CatenaPluginRevit/releases/tag/v1.0.0-beta.114) · 14 de dezembro de 2026 · [CatenaPluginRevit-1.0.0-beta.114.msi](https://github.com/dvalls/CatenaPluginRevit/releases/download/v1.0.0-beta.114/CatenaPluginRevit-1.0.0-beta.114.msi)
 - [**1.0 beta.111**](https://github.com/dvalls/CatenaPluginRevit/releases/tag/v1.0.0-beta.111) · 14 de dezembro de 2026 · [CatenaPluginRevit-1.0.0-beta.111.msi](https://github.com/dvalls/CatenaPluginRevit/releases/download/v1.0.0-beta.111/CatenaPluginRevit-1.0.0-beta.111.msi)
 - [**1.0 beta.108**](https://github.com/dvalls/CatenaPluginRevit/releases/tag/v1.0.0-beta.108) · 13 de dezembro de 2026 · [CatenaPluginRevit-1.0.0-beta.108.msi](https://github.com/dvalls/CatenaPluginRevit/releases/download/v1.0.0-beta.108/CatenaPluginRevit-1.0.0-beta.108.msi)
 - [**1.0 beta.105**](https://github.com/dvalls/CatenaPluginRevit/releases/tag/v1.0.0-beta.105) · 13 de dezembro de 2026 · [CatenaPluginRevit-1.0.0-beta.105.msi](https://github.com/dvalls/CatenaPluginRevit/releases/download/v1.0.0-beta.105/CatenaPluginRevit-1.0.0-beta.105.msi)
@@ -90,7 +91,6 @@ acendem quando o arquivo tem um projeto conectado.
 - [**1.0 beta.101**](https://github.com/dvalls/CatenaPluginRevit/releases/tag/v1.0.0-beta.101) · 12 de dezembro de 2026 · [CatenaPluginRevit-1.0.0-beta.101.msi](https://github.com/dvalls/CatenaPluginRevit/releases/download/v1.0.0-beta.101/CatenaPluginRevit-1.0.0-beta.101.msi)
 - [**1.0 beta.100**](https://github.com/dvalls/CatenaPluginRevit/releases/tag/v1.0.0-beta.100) · 12 de dezembro de 2026 · [CatenaPluginRevit-1.0.0-beta.100.msi](https://github.com/dvalls/CatenaPluginRevit/releases/download/v1.0.0-beta.100/CatenaPluginRevit-1.0.0-beta.100.msi)
 - [**1.0 beta.99**](https://github.com/dvalls/CatenaPluginRevit/releases/tag/v1.0.0-beta.99) · 12 de dezembro de 2026 · [CatenaPluginRevit-1.0.0-beta.99.msi](https://github.com/dvalls/CatenaPluginRevit/releases/download/v1.0.0-beta.99/CatenaPluginRevit-1.0.0-beta.99.msi)
-- [**1.0 beta.98**](https://github.com/dvalls/CatenaPluginRevit/releases/tag/v1.0.0-beta.98) · 12 de dezembro de 2026 · [CatenaPluginRevit-1.0.0-beta.98.msi](https://github.com/dvalls/CatenaPluginRevit/releases/download/v1.0.0-beta.98/CatenaPluginRevit-1.0.0-beta.98.msi)
 - [Todas as versões](https://github.com/dvalls/CatenaPluginRevit/releases)
 
 <details>
